@@ -1,0 +1,10 @@
+pocket-tts
+sounddevice
+soundfile
+scipy
+numpy
+pydub
+torch
+
+
+python instant_clone.py --ref my.wav --text "rowth rarely feels comfortable while it’s happening. It often shows up as confusion, failure, or moments where nothing seems to go your way. But those uncomfortable phases are not signs that you’re falling behind they are proof that you’re stretching beyond what you once knew.." --out out.wav --cache-voice
